@@ -1,0 +1,1572 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>JEANDERSON GOMES PEREIRA DE SOUSA - Canal Oficial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Site oficial do canal JEANDERSON GOMES PEREIRA DE SOUSA. Assista aos vídeos, conheça o criador e inscreva-se no YouTube." />
+
+  <style>
+    /* -------------------------
+       ESTILOS GERAIS
+    -------------------------- */
+    :root {
+      --bg-main: #050816;
+      --bg-card: #0f172a;
+      --bg-soft: #020617;
+      --primary: #22c55e;
+      --primary-dark: #16a34a;
+      --accent: #38bdf8;
+      --text-main: #e5e7eb;
+      --text-soft: #9ca3af;
+      --danger: #ef4444;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.9);
+      --radius-lg: 18px;
+      --transition-fast: 0.2s ease;
+      --transition-slow: 0.45s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0, #020617 45%, #000 100%);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 96px 20px;
+      position: relative;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 1.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .section-heading {
+      font-size: 2.4rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .section-description {
+      max-width: 600px;
+      color: var(--text-soft);
+      margin-bottom: 32px;
+      font-size: 0.98rem;
+    }
+
+    /* -------------------------
+       HEADER FIXO / NAV
+    -------------------------- */
+    header {
+      position: fixed;
+      inset-inline: 0;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(
+        to bottom,
+        rgba(15, 23, 42, 0.98),
+        rgba(15, 23, 42, 0.85),
+        transparent
+      );
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      gap: 16px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      background: #020617;
+      box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.9),
+        0 16px 40px rgba(34, 197, 94, 0.65);
+      overflow: hidden;
+    }
+
+    .logo-icon img {
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+      object-fit: cover;
+    }
+
+    .logo-text-main {
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+    }
+
+    .logo-text-sub {
+      font-size: 0.73rem;
+      color: var(--text-soft);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-bottom: 4px;
+      color: var(--text-soft);
+      transition: color var(--transition-fast);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      transition: width var(--transition-fast);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-main);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .btn-primary,
+    .btn-outline {
+      border-radius: 999px;
+      padding: 10px 22px;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform var(--transition-fast),
+        box-shadow var(--transition-fast), background var(--transition-fast),
+        color var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #4ade80);
+      color: #022c22;
+      box-shadow: 0 12px 30px rgba(34, 197, 94, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(34, 197, 94, 0.6);
+      background: linear-gradient(135deg, #4ade80, var(--primary-dark));
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      color: var(--text-main);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(15, 23, 42, 0.95);
+      transform: translateY(-1px);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      background: rgba(15, 23, 42, 0.95);
+      color: var(--text-main);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .nav-toggle span {
+      width: 18px;
+      height: 2px;
+      background: var(--text-main);
+      position: relative;
+      display: block;
+    }
+
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 18px;
+      height: 2px;
+      background: var(--text-main);
+    }
+
+    .nav-toggle span::before {
+      top: -5px;
+    }
+
+    .nav-toggle span::after {
+      top: 5px;
+    }
+
+    .nav-mobile {
+      display: none;
+      flex-direction: column;
+      gap: 18px;
+      padding: 12px 20px 18px;
+      background: radial-gradient(circle at top, #0f172a 0, #020617 60%);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .nav-mobile a {
+      font-size: 0.93rem;
+      color: var(--text-soft);
+    }
+
+    .nav-mobile a:hover {
+      color: var(--text-main);
+    }
+
+    /* -------------------------
+       HERO / INÍCIO
+    -------------------------- */
+    #inicio {
+      min-height: 100vh;
+      padding-top: 110px;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.7fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-badge span {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.25);
+    }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 4vw, 3.3rem);
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(120deg, #22c55e, #38bdf8, #f97316);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.02rem;
+      color: var(--text-soft);
+      max-width: 520px;
+      margin-bottom: 22px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 26px;
+      font-size: 0.86rem;
+      color: var(--text-soft);
+    }
+
+    .hero-meta span {
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .hero-note {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .hero-note strong {
+      color: var(--accent);
+    }
+
+    .hero-aside {
+      position: relative;
+      isolation: isolate;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top left, #1d283a 0, #020617 45%);
+      border-radius: 24px;
+      padding: 18px 18px 20px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-avatar {
+      position: relative;
+      margin-bottom: 12px;
+    }
+
+    .hero-avatar-circle {
+      width: 100px;
+      height: 100px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 10%, #22c55e, #0f172a 55%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 4px solid rgba(15, 23, 42, 0.9);
+      box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.45),
+        0 14px 40px rgba(15, 23, 42, 0.9);
+      overflow: hidden;
+    }
+
+    .hero-avatar-circle img {
+      width: 100%;
+      height: 100%;
+      border-radius: 999px;
+      object-fit: cover;
+    }
+
+    .hero-status {
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .hero-status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.3);
+    }
+
+    .hero-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 2px;
+    }
+
+    .hero-card p {
+      font-size: 0.86rem;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .hero-tags span {
+      font-size: 0.74rem;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: rgba(15, 23, 42, 0.8);
+    }
+
+    .hero-highlight {
+      font-size: 0.78rem;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.8rem;
+      margin-top: 10px;
+    }
+
+    .hero-stat {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 16px;
+      background: radial-gradient(circle at top, #0f172a 0, #020617 65%);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 0.95rem;
+    }
+
+    .hero-orbit {
+      position: absolute;
+      inset: -60px;
+      pointer-events: none;
+      opacity: 0.2;
+      background:
+        radial-gradient(circle at 10% 20%, #22c55e 0, transparent 55%),
+        radial-gradient(circle at 90% 0%, #38bdf8 0, transparent 55%),
+        radial-gradient(circle at 0% 100%, #f97316 0, transparent 55%);
+      mix-blend-mode: screen;
+      animation: orbit 18s linear infinite alternate;
+    }
+
+    @keyframes orbit {
+      from {
+        transform: translate3d(-10px, 10px, 0) rotate(0deg);
+      }
+      to {
+        transform: translate3d(10px, -10px, 0) rotate(6deg);
+      }
+    }
+
+    /* -------------------------
+       SOBRE
+    -------------------------- */
+    #sobre {
+      background: radial-gradient(circle at top, #020617 0, #020617 40%, #000 100%);
+    }
+
+    .sobre-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.5fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .sobre-media {
+      position: relative;
+      isolation: isolate;
+    }
+
+    .sobre-card {
+      border-radius: var(--radius-lg);
+      background: radial-gradient(circle at top left, #1e293b 0, #020617 45%);
+      padding: 18px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      overflow: hidden;
+    }
+
+    .sobre-illustration {
+      aspect-ratio: 4 / 3;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #22c55e 0, #0f172a 40%, #38bdf8 100%);
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+    }
+
+    .controller {
+      width: 130px;
+      height: 80px;
+      border-radius: 40px;
+      background: #020617;
+      border: 4px solid #22c55e;
+      position: relative;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+    }
+
+    .controller::before,
+    .controller::after {
+      content: "";
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      border: 3px solid #22c55e;
+      top: 16px;
+    }
+
+    .controller::before {
+      left: 18px;
+    }
+
+    .controller::after {
+      right: 18px;
+    }
+
+    .controller-line {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      border-radius: 999px;
+      border: 2px dashed rgba(148, 163, 184, 0.45);
+      top: -18px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: spin 18s linear infinite;
+    }
+
+    @keyframes spin {
+      from {
+        transform: translateX(-50%) rotate(0deg);
+      }
+      to {
+        transform: translateX(-50%) rotate(360deg);
+      }
+    }
+
+    .sobre-tag {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      background: rgba(15, 23, 42, 0.92);
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+      font-size: 0.78rem;
+    }
+
+    .sobre-pill {
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      text-align: center;
+      color: var(--text-soft);
+    }
+
+    .sobre-text p {
+      color: var(--text-soft);
+      margin-bottom: 12px;
+      font-size: 0.98rem;
+    }
+
+    .sobre-mvv {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .mvv-card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 16px;
+      padding: 12px 12px 14px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      font-size: 0.84rem;
+    }
+
+    .mvv-card h4 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 6px;
+      color: var(--accent);
+    }
+
+    .mvv-card p {
+      color: var(--text-soft);
+      font-size: 0.8rem;
+    }
+
+    /* -------------------------
+       VÍDEOS
+    -------------------------- */
+    #videos {
+      background: radial-gradient(circle at top, #020617 0, #020617 40%, #000 100%);
+    }
+
+    .videos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .video-card {
+      background: rgba(15, 23, 42, 0.95);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      transform: translateY(0);
+      transition: transform var(--transition-slow),
+        box-shadow var(--transition-slow), border-color var(--transition-slow);
+    }
+
+    .video-thumb {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .video-thumb iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .video-meta {
+      padding: 14px 14px 15px;
+    }
+
+    .video-title {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .video-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .video-tag {
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+    }
+
+    .video-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 55px rgba(15, 23, 42, 0.9);
+      border-color: rgba(56, 189, 248, 0.6);
+    }
+
+    .videos-footer {
+      margin-top: 24px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* -------------------------
+       CONTEÚDOS
+    -------------------------- */
+    #conteudos {
+      background: radial-gradient(circle at top, #020617 0, #020617 40%, #000 100%);
+    }
+
+    .conteudos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .content-card {
+      position: relative;
+      padding: 18px 16px 20px;
+      border-radius: var(--radius-lg);
+      background: radial-gradient(circle at top left, #0f172a 0, #020617 60%);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      overflow: hidden;
+      transform: translateY(12px);
+      opacity: 0;
+      transition: transform var(--transition-slow), opacity var(--transition-slow),
+        box-shadow var(--transition-slow), border-color var(--transition-slow);
+    }
+
+    .content-card.visible {
+      transform: translateY(0);
+      opacity: 1;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .content-icon {
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .content-title {
+      font-size: 1rem;
+      margin-bottom: 5px;
+    }
+
+    .content-text {
+      font-size: 0.86rem;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+    }
+
+    .content-tag {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+    }
+
+    .content-orbit {
+      position: absolute;
+      inset: -40px;
+      opacity: 0.2;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 0 100%, #22c55e 0, transparent 60%),
+        radial-gradient(circle at 100% 0, #38bdf8 0, transparent 60%);
+      mix-blend-mode: screen;
+    }
+
+    /* -------------------------
+       CONTATO
+    -------------------------- */
+    #contato {
+      background: radial-gradient(circle at top, #020617 0, #020617 40%, #000 100%);
+    }
+
+    .contact-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.3fr);
+      gap: 32px;
+      align-items: center;
+    }
+
+    .contact-info {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+    }
+
+    .contact-highlight {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      font-size: 0.86rem;
+    }
+
+    .contact-highlight span {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .contact-form {
+      background: rgba(15, 23, 42, 0.96);
+      border-radius: 22px;
+      padding: 20px 18px 18px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .form-row {
+      margin-bottom: 14px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.8rem;
+      margin-bottom: 4px;
+      color: var(--text-soft);
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 9px 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      background: rgba(15, 23, 42, 0.95);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color var(--transition-fast),
+        box-shadow var(--transition-fast), background var(--transition-fast);
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.4);
+      background: #020617;
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 110px;
+      max-height: 220px;
+    }
+
+    .form-error {
+      font-size: 0.75rem;
+      color: var(--danger);
+      margin-top: 2px;
+      display: none;
+    }
+
+    .form-success {
+      display: none;
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: #4ade80;
+    }
+
+    .form-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 8px;
+    }
+
+    /* -------------------------
+       FOOTER
+    -------------------------- */
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      background: #020617;
+      padding: 18px 20px 20px;
+      font-size: 0.8rem;
+      color: var(--text-soft);
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 10px;
+      font-size: 1.1rem;
+    }
+
+    .footer-social a {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background var(--transition-fast),
+        color var(--transition-fast), transform var(--transition-fast),
+        box-shadow var(--transition-fast);
+    }
+
+    .footer-social a:hover {
+      background: radial-gradient(circle at top, #22c55e, #0f172a);
+      color: #020617;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.9);
+    }
+
+    /* -------------------------
+       RESPONSIVIDADE
+    -------------------------- */
+    @media (max-width: 980px) {
+      .hero-inner,
+      .sobre-inner,
+      .contact-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-aside {
+        order: -1;
+      }
+
+      .videos-grid,
+      .conteudos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav-cta {
+        gap: 6px;
+      }
+
+      #inicio {
+        padding-top: 96px;
+      }
+
+      section {
+        padding-inline: 16px;
+      }
+
+      .videos-grid,
+      .conteudos-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .sobre-mvv {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .sobre-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-title {
+        font-size: 2.1rem;
+      }
+
+      .hero-card {
+        padding: 14px;
+      }
+
+      .hero-avatar-circle {
+        width: 84px;
+        height: 84px;
+      }
+
+      .section-heading {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <div class="nav">
+      <div class="logo-wrap">
+        <div class="logo-icon">
+          <!-- Foto do canal no logo -->
+          <img src="perfil-jeanderson.png" alt="Foto do canal JEANDERSON GOMES PEREIRA DE SOUSA">
+        </div>
+        <div>
+          <div class="logo-text-main">JEANDERSON GOMES PEREIRA DE SOUSA</div>
+          <div class="logo-text-sub">canal oficial de games</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#conteudos">Conteúdos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="nav-cta">
+        <button class="btn-outline" id="navScrollVideos">Ver vídeos</button>
+        <button class="btn-primary" id="navSubscribe">
+          <span>Inscreva-se</span>
+          <span>▶</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav-mobile" id="navMobile">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#conteudos">Conteúdos</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <!-- INÍCIO / HERO -->
+  <section id="inicio">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-badge">
+          <span></span>
+          Canal de games, aventuras e diversão
+        </div>
+        <h1 class="hero-title">
+          Bem-vindo ao <span>universo gamer</span> de<br />
+          JEANDERSON GOMES PEREIRA DE SOUSA
+        </h1>
+        <p class="hero-subtitle">
+          Lives, séries e desafios em Minecraft, Roblox, jogos de terror e muito
+          mais. Acompanhe cada episódio, interaja no chat e faça parte da
+          comunidade que joga junto.
+        </p>
+
+        <div class="hero-meta">
+          <span>🎮 Gameplay ao vivo</span>
+          <span>💬 Interação com inscritos</span>
+          <span>🔥 Conteúdo família gamer</span>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn-primary" id="heroWatch">
+            ▶ Ver vídeos agora
+          </button>
+          <button class="btn-outline" id="heroSubscribe">
+            ⭐ Inscrever-se no YouTube
+          </button>
+        </div>
+
+        <p class="hero-note">
+          Dica: envie este site para os amigos e chame todos para jogar junto
+          nas próximas lives. <strong>Quanto mais gente, mais divertido!</strong>
+        </p>
+      </div>
+
+      <aside class="hero-aside">
+        <div class="hero-card">
+          <div class="hero-avatar">
+            <div class="hero-avatar-circle">
+              <!-- Foto do canal no avatar -->
+              <img src="perfil-jeanderson.png" alt="Foto do canal JEANDERSON GOMES PEREIRA DE SOUSA">
+            </div>
+            <div class="hero-status">
+              <span class="hero-status-dot"></span>
+              AO VIVO (quando em live)
+            </div>
+          </div>
+          <h3>JEANDERSON GOMES PEREIRA DE SOUSA</h3>
+          <p>
+            Criador de conteúdo apaixonado por games, sempre buscando trazer
+            vídeos divertidos, desafios criativos e partidas com a galera.
+          </p>
+          <div class="hero-tags">
+            <span>🎮 Minecraft</span>
+            <span>🧸 Poppy Playtime</span>
+            <span>🚪 Doors</span>
+            <span>🕹️ Roblox</span>
+          </div>
+          <div class="hero-highlight">
+            “Cada vídeo é uma nova aventura para viver com os inscritos.”
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>+ vídeos</strong>
+              <span> conteúdo sempre crescendo </span>
+            </div>
+            <div class="hero-stat">
+              <strong>Comunidade</strong>
+              <span> inscritos e amigos gamers </span>
+            </div>
+            <div class="hero-stat">
+              <strong>Lives</strong>
+              <span> jogando com o chat </span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-orbit"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="container sobre-inner">
+      <div class="sobre-media">
+        <div class="sobre-card">
+          <div class="sobre-illustration" aria-hidden="true">
+            <div class="controller">
+              <div class="controller-line"></div>
+            </div>
+            <div class="sobre-tag">Conteúdo gamer em alta energia</div>
+          </div>
+          <div class="sobre-grid">
+            <div class="sobre-pill">Gameplay comentado</div>
+            <div class="sobre-pill">Desafios criativos</div>
+            <div class="sobre-pill">Diversão em família</div>
+            <div class="sobre-pill">Lives especiais</div>
+            <div class="sobre-pill">Histórias e aventuras</div>
+            <div class="sobre-pill">Comunidade unida</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sobre-text">
+        <p class="section-title">Sobre o canal</p>
+        <h2 class="section-heading">Quem é JEANDERSON GOMES PEREIRA DE SOUSA?</h2>
+        <p>
+          JEANDERSON GOMES PEREIRA DE SOUSA é o criador de um canal dedicado a
+          jogos, diversão e momentos descontraídos com a comunidade. Cada vídeo
+          é pensado para entreter, aproximar o público e transformar gameplays
+          em experiências marcantes.
+        </p>
+        <p>
+          Entre aventuras em Minecraft, partidas de Roblox, mapas assustadores e
+          jogos de história, o foco está em divertir, aprender e compartilhar
+          boas risadas com quem acompanha o canal.
+        </p>
+
+        <div class="sobre-mvv">
+          <div class="mvv-card">
+            <h4>Missão</h4>
+            <p>
+              Criar conteúdo de games divertido, leve e envolvente, onde cada
+              inscrito se sinta jogando junto e fazendo parte da jornada.
+            </p>
+          </div>
+          <div class="mvv-card">
+            <h4>Visão</h4>
+            <p>
+              Construir uma comunidade gamer positiva, que cresce unida,
+              respeitando todos e incentivando novos jogadores a criarem também.
+            </p>
+          </div>
+          <div class="mvv-card">
+            <h4>Objetivos</h4>
+            <p>
+              Aumentar a frequência de lives, trazer novas séries de jogos,
+              ouvir sugestões dos inscritos e evoluir junto com o público.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VÍDEOS -->
+  <section id="videos">
+    <div class="container">
+      <p class="section-title">Vídeos em destaque</p>
+      <h2 class="section-heading">Assista às últimas aventuras</h2>
+      <p class="section-description">
+        Separe um tempo, coloque o fone e mergulhe em mundos cheios de desafios.
+        Estes vídeos representam o espírito do canal: diversão, criatividade e
+        interação com quem está assistindo.
+      </p>
+
+      <div class="videos-grid">
+        <article class="video-card">
+          <div class="video-thumb">
+            <iframe src="https://www.youtube.com/embed/TxQS0PMZkos" title="Minecraft em apenas um bloco" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-meta">
+            <h3 class="video-title">Minecraft em apenas um bloco</h3>
+            <div class="video-info">
+              <span>Desafio em mundo limitado e muita estratégia.</span>
+              <span class="video-tag">Minecraft</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <iframe src="https://www.youtube.com/embed/tvWdiVOFzns" title="Poppy Playtime Live" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-meta">
+            <h3 class="video-title">Live de Poppy Playtime Capítulo 1</h3>
+            <div class="video-info">
+              <span>Explorando a fábrica, sustos e reações ao vivo.</span>
+              <span class="video-tag">Terror</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <iframe src="https://www.youtube.com/embed/zNsvnjDg0Wk" title="Meu primo me matou no Roblox" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-meta">
+            <h3 class="video-title">Meu primo me derrotou no Roblox</h3>
+            <div class="video-info">
+              <span>Partidas engraçadas, risadas e desafios em família.</span>
+              <span class="video-tag">Roblox</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="videos-footer">
+        <button class="btn-primary" id="btnMoreYouTube">
+          ▶ Ver mais no YouTube
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEÚDOS -->
+  <section id="conteudos">
+    <div class="container">
+      <p class="section-title">Conteúdos do canal</p>
+      <h2 class="section-heading">O que você encontra por aqui</h2>
+      <p class="section-description">
+        O canal mistura aventuras inéditas, desafios propostos pelos inscritos,
+        séries de história e lives especiais. Veja alguns dos tipos de conteúdo
+        que aparecem com frequência nos vídeos.
+      </p>
+
+      <div class="conteudos-grid">
+        <article class="content-card scroll-animate">
+          <div class="content-orbit"></div>
+          <div class="content-icon">🧱</div>
+          <h3 class="content-title">Séries em Minecraft</h3>
+          <p class="content-text">
+            Mundos sobrevivência, desafios em um único bloco e construções
+            criativas que evoluem a cada episódio.
+          </p>
+          <p class="content-tag">mundo aberto &amp; criatividade</p>
+        </article>
+
+        <article class="content-card scroll-animate">
+          <div class="content-orbit"></div>
+          <div class="content-icon">👻</div>
+          <h3 class="content-title">Jogos de terror</h3>
+          <p class="content-text">
+            Poppy Playtime, Doors e outros títulos cheios de suspense, sustos
+            inesperados e reações espontâneas.
+          </p>
+          <p class="content-tag">adrenalina &amp; emoção</p>
+        </article>
+
+        <article class="content-card scroll-animate">
+          <div class="content-orbit"></div>
+          <div class="content-icon">🕹️</div>
+          <h3 class="content-title">Roblox e mini games</h3>
+          <p class="content-text">
+            Jogos rápidos, mapas criativos, partidas em grupo e participações
+            com amigos e familiares.
+          </p>
+          <p class="content-tag">diversão em família</p>
+        </article>
+
+        <article class="content-card scroll-animate">
+          <div class="content-orbit"></div>
+          <div class="content-icon">🎥</div>
+          <h3 class="content-title">Lives especiais</h3>
+          <p class="content-text">
+            Transmissões ao vivo com chat, interação em tempo real e espaço para
+            sugestões e desafios dos inscritos.
+          </p>
+          <p class="content-tag">ao vivo com o chat</p>
+        </article>
+
+        <article class="content-card scroll-animate">
+          <div class="content-orbit"></div>
+          <div class="content-icon">⭐</div>
+          <h3 class="content-title">Desafios da comunidade</h3>
+          <p class="content-text">
+            Ideias enviadas pelos inscritos, metas de likes e desafios malucos
+            que deixam os vídeos ainda mais memoráveis.
+          </p>
+          <p class="content-tag">participação dos inscritos</p>
+        </article>
+
+        <article class="content-card scroll-animate">
+          <div class="content-orbit"></div>
+          <div class="content-icon">🧩</div>
+          <h3 class="content-title">Histórias e séries longas</h3>
+          <p class="content-text">
+            Playlists organizadas para acompanhar a evolução de cada mapa,
+            personagem e mundo ao longo dos episódios.
+          </p>
+          <p class="content-tag">sagas completas</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="container contact-inner">
+      <div>
+        <p class="section-title">Contato</p>
+        <h2 class="section-heading">Fale com o criador</h2>
+        <p class="section-description">
+          Tem uma ideia de vídeo, quer sugerir um jogo novo ou enviar um
+          feedback sobre o canal? Use o formulário ao lado para mandar sua
+          mensagem. É um espaço pensado para aproximar ainda mais a comunidade.
+        </p>
+
+        <div class="contact-info">
+          <p>
+            Mensagens educadas, construtivas e respeitosas são sempre bem-vindas.
+            Mesmo sem resposta imediata, todas as sugestões ajudam a melhorar o
+            conteúdo.
+          </p>
+          <div class="contact-highlight">
+            💡 Dica: conte qual é o seu jogo preferido, se já apareceu em algum
+            vídeo e o que gostaria de ver nas próximas lives. <br />
+            <span>Quem acompanha ajuda a construir o canal.</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label class="form-label" for="nome">Nome</label>
+          <input class="form-input" type="text" id="nome" name="nome" placeholder="Como você gostaria de ser chamado(a)?" />
+          <div class="form-error" id="errorNome">Por favor, informe seu nome.</div>
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="email">E-mail</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="Seu e-mail para contato" />
+          <div class="form-error" id="errorEmail">
+            Digite um e-mail válido (ex: voce@exemplo.com).
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="mensagem">Mensagem</label>
+          <textarea class="form-textarea" id="mensagem" name="mensagem" placeholder="Escreva sua sugestão, feedback ou mensagem para o canal."></textarea>
+          <div class="form-error" id="errorMensagem">
+            A mensagem precisa ter pelo menos 10 caracteres.
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Enviar mensagem</button>
+        </div>
+
+        <div class="form-success" id="successMessage">
+          ✅ Mensagem enviada com sucesso! (Simulação) Obrigado por apoiar o
+          canal.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        © <span id="year"></span> JEANDERSON GOMES PEREIRA DE SOUSA. Todos os
+        direitos reservados.
+      </div>
+      <div class="footer-social">
+        <a href="https://www.youtube.com/@jeanderson_games" target="_blank" aria-label="YouTube">
+          ▶
+        </a>
+        <a href="https://www.youtube.com/@jeanderson_games/community" target="_blank" aria-label="Comunidade do YouTube">
+          💬
+        </a>
+        <a href="#contato" aria-label="Contato">
+          ✉️
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // URL do canal (altere se necessário)
+    const YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@jeanderson_games";
+
+    // Navegação: botões que levam ao YouTube ou rolagem suave extra
+    document.getElementById("navSubscribe").addEventListener("click", () => {
+      window.open(YOUTUBE_CHANNEL_URL + "?sub_confirmation=1", "_blank");
+    });
+
+    document.getElementById("heroSubscribe").addEventListener("click", () => {
+      window.open(YOUTUBE_CHANNEL_URL + "?sub_confirmation=1", "_blank");
+    });
+
+    document.getElementById("btnMoreYouTube").addEventListener("click", () => {
+      window.open(YOUTUBE_CHANNEL_URL, "_blank");
+    });
+
+    document.getElementById("navScrollVideos").addEventListener("click", () => {
+      document.querySelector("#videos").scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.getElementById("heroWatch").addEventListener("click", () => {
+      document.querySelector("#videos").scrollIntoView({ behavior: "smooth" });
+    });
+
+    // Menu mobile
+    const navToggle = document.getElementById("navToggle");
+    const navMobile = document.getElementById("navMobile");
+
+    navToggle.addEventListener("click", () => {
+      const isOpen = navMobile.style.display === "flex";
+      navMobile.style.display = isOpen ? "none" : "flex";
+    });
+
+    navMobile.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navMobile.style.display = "none";
+      });
+    });
+
+    // Animação de cards da seção Conteúdos ao rolar
+    const animatedCards = document.querySelectorAll(".scroll-animate");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.3 }
+    );
+
+    animatedCards.forEach((card) => observer.observe(card));
+
+    // Validação básica do formulário de contato
+    const contactForm = document.getElementById("contactForm");
+    const nomeInput = document.getElementById("nome");
+    const emailInput = document.getElementById("email");
+    const mensagemInput = document.getElementById("mensagem");
+
+    const errorNome = document.getElementById("errorNome");
+    const errorEmail = document.getElementById("errorEmail");
+    const errorMensagem = document.getElementById("errorMensagem");
+    const successMessage = document.getElementById("successMessage");
+
+    function validateEmail(email) {
+      const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return regex.test(String(email).toLowerCase());
+    }
+
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      let isValid = true;
+
+      // Nome
+      if (!nomeInput.value.trim()) {
+        errorNome.style.display = "block";
+        isValid = false;
+      } else {
+        errorNome.style.display = "none";
+      }
+
+      // E-mail
+      if (!emailInput.value.trim() || !validateEmail(emailInput.value.trim())) {
+        errorEmail.style.display = "block";
+        isValid = false;
+      } else {
+        errorEmail.style.display = "none";
+      }
+
+      // Mensagem
+      if (!mensagemInput.value.trim() || mensagemInput.value.trim().length < 10) {
+        errorMensagem.style.display = "block";
+        isValid = false;
+      } else {
+        errorMensagem.style.display = "none";
+      }
+
+      if (!isValid) return;
+
+      // Simulação de envio (sem backend)
+      successMessage.style.display = "block";
+
+      // Limpar campos após breve atraso
+      setTimeout(() => {
+        contactForm.reset();
+      }, 400);
+    });
+
+    // Ano atual no footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
